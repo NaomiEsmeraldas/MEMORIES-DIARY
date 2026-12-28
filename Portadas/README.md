@@ -1,5 +1,6 @@
 Portada de 
 
+
 Galletas:
 <img width="720" height="1280" alt="por galletas" src="https://github.com/user-attachments/assets/38a94d90-3b3c-4c89-8e84-c27cfb8e9484" />
 
