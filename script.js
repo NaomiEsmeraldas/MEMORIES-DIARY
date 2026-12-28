@@ -1,132 +1,68 @@
 const buscador = document.getElementById("buscador");
-
 const filtros = document.querySelectorAll(".filtro");
-
 const tarjetas = document.querySelectorAll(".tarjeta");
-
 const grupos = document.querySelectorAll(".grupo");
-
 const resultado = document.getElementById("resultado");
 
+let filtroActual = "todos";
 
-let categoriaActual = "todos";
-
-
-function actualizarCatalogo() {
-
-    const texto = buscador.value
-        .toLowerCase()
-        .trim();
-
-    let cantidad = 0;
+function actualizarContenido() {
+    const busqueda = buscador.value.toLowerCase().trim();
+    let encontrados = 0;
 
     tarjetas.forEach(tarjeta => {
-
         const categoria = tarjeta.dataset.category;
+        const texto = tarjeta.textContent.toLowerCase();
+        const coincideCategoria = filtroActual === "todos" || categoria === filtroActual;
+        const coincideBusqueda = texto.includes(busqueda);
+        const mostrar = coincideCategoria && coincideBusqueda;
 
-        const contenido = tarjeta.textContent.toLowerCase();
-
-        const coincideCategoria =
-            categoriaActual === "todos" ||
-            categoria === categoriaActual;
-
-        const coincideTexto = contenido.includes(texto);
-
-        const mostrar = coincideCategoria && coincideTexto;
-
-        tarjeta.classList.toggle("oculto", !mostrar);
+        tarjeta.style.display = mostrar ? "" : "none";
 
         if (mostrar) {
-            cantidad++;
+            encontrados++;
         }
-
     });
 
     grupos.forEach(grupo => {
-
-        const visibles = grupo.querySelectorAll(
-            ".tarjeta:not(.oculto)"
-        );
-
-        grupo.classList.toggle(
-            "oculto",
-            visibles.length === 0
-        );
-
+        const tarjetasVisibles = grupo.querySelectorAll('.tarjeta:not([style*="display: none"])');
+        grupo.style.display = tarjetasVisibles.length > 0 ? "" : "none";
     });
 
-    if (cantidad === 0) {
-
-        resultado.textContent =
-            "No se encontraron resultados. Intenta otra búsqueda.";
-
-    } else {
-
-        resultado.textContent =
-            `Se encontraron ${cantidad} contenidos.`;
-
-    }
-
+    resultado.style.display = encontrados === 0 ? "block" : "none";
 }
 
-buscador.addEventListener("input", actualizarCatalogo);
+buscador.addEventListener("input", actualizarContenido);
 
 filtros.forEach(filtro => {
-
     filtro.addEventListener("click", () => {
-
-        filtros.forEach(boton => {
-            boton.classList.remove("activo");
-        });
-
+        filtros.forEach(boton => boton.classList.remove("activo"));
         filtro.classList.add("activo");
 
-        categoriaActual = filtro.dataset.filter;
-
-        actualizarCatalogo();
-
+        filtroActual = filtro.dataset.filter;
+        actualizarContenido();
     });
-
 });
 
 const modal = document.getElementById("modal");
-
 const modalTitulo = document.getElementById("modal-titulo");
-
 const modalTexto = document.getElementById("modal-texto");
-
 const cerrar = document.getElementById("cerrar");
 
-const botonesDetalle = document.querySelectorAll(".detalle");
-
-botonesDetalle.forEach(boton => {
-
+document.querySelectorAll(".detalle").forEach(boton => {
     boton.addEventListener("click", () => {
-
         modalTitulo.textContent = boton.dataset.title;
-
         modalTexto.textContent = boton.dataset.description;
-
         modal.showModal();
-
     });
-
 });
 
 cerrar.addEventListener("click", () => {
-
     modal.close();
-
 });
 
 modal.addEventListener("click", evento => {
-
     if (evento.target === modal) {
-
         modal.close();
-
     }
-
 });
-
-actualizarCatalogo();
