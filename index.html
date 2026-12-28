@@ -1,24 +1,16 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Repositorio digital de videos escolares, portadas y descripciones.">
-
-    <title>Cherry Archive | Repositorio Digital</title>
-
+    <title>REPOSITORIO</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- ENCABEZADO Y NAVEGACION -->
-    <header class="header">
-        <nav class="navbar">
-            <a href="#inicio" class="logo">CHERRY ARCHIVE ♡</a>
-
-            <div class="nav-links">
+    <header>
+        <nav class="navegacion">
+            <a href="#inicio" class="logo">CHERRY ARCHIVE</a>
+            <div class="menu">
                 <a href="#inicio">Inicio</a>
                 <a href="#originales">Originales</a>
                 <a href="#editados">Editados</a>
@@ -29,374 +21,164 @@
     </header>
 
     <main>
-
         <section class="hero" id="inicio">
-            <span class="etiqueta">ARCHIVO AUDIOVISUAL ACADÉMICO</span>
-
-            <h1>Repositorio Digital<br>de Videos</h1>
-
-            <p>
-                Un espacio destinado a recopilar, organizar y consultar
-                producciones audiovisuales de experiencias escolares.
-            </p>
-
-            <a href="#originales" class="boton">
-                Explorar catálogo
-            </a>
+            <p class="subtitulo">UN ESPACIO PARA GUARDAR RECUERDOS</p>
+            <h1>REPOSITORIO</h1>
+            <p class="hero-texto">Un pequeño archivo digital donde cada video, portada y descripción tiene su propio lugar.</p>
+            <a href="#contenido" class="boton">Explorar archivo</a>
         </section>
 
-        <!-- ESTADISTICAS -->
         <section class="estadisticas">
-
-            <div>
-                <strong>03</strong>
-                <span>Videos originales</span>
-            </div>
-
-            <div>
-                <strong>03</strong>
-                <span>Videos editados</span>
-            </div>
-
-            <div>
-                <strong>03</strong>
-                <span>Portadas</span>
-            </div>
-
-            <div>
-                <strong>03</strong>
-                <span>Descripciones</span>
-            </div>
-
+            <div><strong>03</strong><span>Originales</span></div>
+            <div><strong>03</strong><span>Editados</span></div>
+            <div><strong>03</strong><span>Portadas</span></div>
+            <div><strong>03</strong><span>Descripciones</span></div>
         </section>
 
-        <section class="seccion" id="catalogo">
-
-            <div class="titulo-seccion">
-                <span>COLECCIÓN AUDIOVISUAL</span>
-                <h2>Explorar contenido</h2>
-                <p>Encuentra cada producción dentro del repositorio.</p>
+        <section class="contenido" id="contenido">
+            <div class="encabezado-seccion">
+                <p class="subtitulo">DESCUBRE LA COLECCIÓN</p>
+                <h2>Nuestro archivo</h2>
             </div>
 
-            <div class="busqueda">
-                <input
-                    type="search"
-                    id="buscador"
-                    placeholder="Buscar por título o descripción..."
-                    aria-label="Buscar contenido">
-            </div>
-            
+            <input type="text" id="buscador" placeholder="Buscar en el archivo...">
+
             <div class="filtros">
-
-                <button class="filtro activo" data-filter="todos">
-                    Todos
-                </button>
-
-                <button class="filtro" data-filter="originales">
-                    Originales
-                </button>
-
-                <button class="filtro" data-filter="editados">
-                    Editados
-                </button>
-
-                <button class="filtro" data-filter="portadas">
-                    Portadas
-                </button>
-
-                <button class="filtro" data-filter="descripciones">
-                    Descripciones
-                </button>
-
+                <button class="filtro activo" data-filter="todos">Todos</button>
+                <button class="filtro" data-filter="originales">Originales</button>
+                <button class="filtro" data-filter="editados">Editados</button>
+                <button class="filtro" data-filter="portadas">Portadas</button>
+                <button class="filtro" data-filter="descripciones">Descripciones</button>
             </div>
 
-            <p id="resultado" class="resultado" aria-live="polite"></p>
-
-            <!-- 01 VIDEOS ORIGINALES -->
-            <div class="grupo" id="originales">
-
-                <div class="grupo-titulo">
-                    <span>01 / REGISTRO ORIGINAL</span>
-                    <h2>Videos originales</h2>
-                    <p>Material audiovisual detrás de cámaras.</p>
-                </div>
-
-                <div class="galeria">
-
+            <section class="grupo" id="originales">
+                <h2>Videos originales</h2>
+                <div class="rejilla">
                     <article class="tarjeta" data-category="originales">
-                        <div class="miniatura galletas">
-                            <span>01</span>
-                            <i>ORIGINAL</i>
-                        </div>
-
-                        <div class="card-body">
-                            <span class="categoria">DETRÁS DE CÁMARAS</span>
-                            <h3>Creación de galletas</h3>
-                            <p>Registro del proceso de elaboración de galletas.</p>
-
-                            <a class="enlace-video"
-                               href="https://drive.google.com/"
-                               target="_blank" rel="noopener">
-                                Ver video ↗
-                            </a>
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Original</span>
+                            <h3>Video original 01</h3>
+                            <a href="https://drive.google.com/" target="_blank">Ver video ↗</a>
                         </div>
                     </article>
-
                     <article class="tarjeta" data-category="originales">
-                        <div class="miniatura rap">
-                            <span>02</span>
-                            <i>ORIGINAL</i>
-                        </div>
-
-                        <div class="card-body">
-                            <span class="categoria">PROCESO CREATIVO</span>
-                            <h3>Elaboración de un rap</h3>
-                            <p>Grabaciones, errores y momentos espontáneos.</p>
-
-                            <a class="enlace-video"
-                               href="https://drive.google.com/"
-                               target="_blank" rel="noopener">
-                                Ver video ↗
-                            </a>
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Original</span>
+                            <h3>Video original 02</h3>
+                            <a href="https://drive.google.com/" target="_blank">Ver video ↗</a>
                         </div>
                     </article>
-
                     <article class="tarjeta" data-category="originales">
-                        <div class="miniatura salida">
-                            <span>03</span>
-                            <i>ORIGINAL</i>
-                        </div>
-
-                        <div class="card-body">
-                            <span class="categoria">EXPERIENCIA</span>
-                            <h3>Registro de una salida</h3>
-                            <p>Momentos capturados durante una salida grupal.</p>
-
-                            <a class="enlace-video"
-                               href="https://drive.google.com/"
-                               target="_blank" rel="noopener">
-                                Ver video ↗
-                            </a>
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Original</span>
+                            <h3>Video original 03</h3>
+                            <a href="https://drive.google.com/" target="_blank">Ver video ↗</a>
                         </div>
                     </article>
-
                 </div>
-            </div>
+            </section>
 
-            <!-- 02 VIDEOS EDITADOS -->
-            <div class="grupo" id="editados">
-
-                <div class="grupo-titulo">
-                    <span>02 / PRODUCCIÓN FINAL</span>
-                    <h2>Videos editados</h2>
-                    <p>Versiones finales de las tres producciones.</p>
-                </div>
-
-                <div class="galeria">
-
+            <section class="grupo" id="editados">
+                <h2>Videos editados</h2>
+                <div class="rejilla">
                     <article class="tarjeta" data-category="editados">
-                        <div class="miniatura galletas">
-                            <span>01</span>
-                            <i>EDITADO</i>
-                        </div>
-
-                        <div class="card-body">
-                            <span class="categoria">PRODUCCIÓN FINAL</span>
-                            <h3>Creación de galletas</h3>
-                            <p>Versión editada del proceso de elaboración.</p>
-
-                            <a class="enlace-video"
-                               href="https://drive.google.com/"
-                               target="_blank" rel="noopener">
-                                Ver video ↗
-                            </a>
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Editado</span>
+                            <h3>Video editado 01</h3>
+                            <a href="https://drive.google.com/" target="_blank">Ver video ↗</a>
                         </div>
                     </article>
-
                     <article class="tarjeta" data-category="editados">
-                        <div class="miniatura rap">
-                            <span>02</span>
-                            <i>EDITADO</i>
-                        </div>
-
-                        <div class="card-body">
-                            <span class="categoria">PRODUCCIÓN FINAL</span>
-                            <h3>Elaboración de un rap</h3>
-                            <p>Versión final de la producción musical.</p>
-
-                            <a class="enlace-video"
-                               href="https://drive.google.com/"
-                               target="_blank" rel="noopener">
-                                Ver video ↗
-                            </a>
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Editado</span>
+                            <h3>Video editado 02</h3>
+                            <a href="https://drive.google.com/" target="_blank">Ver video ↗</a>
                         </div>
                     </article>
-
                     <article class="tarjeta" data-category="editados">
-                        <div class="miniatura salida">
-                            <span>03</span>
-                            <i>EDITADO</i>
-                        </div>
-
-                        <div class="card-body">
-                            <span class="categoria">PRODUCCIÓN FINAL</span>
-                            <h3>Registro de una salida</h3>
-                            <p>Versión editada de la experiencia grupal.</p>
-
-                            <a class="enlace-video"
-                               href="https://drive.google.com/"
-                               target="_blank" rel="noopener">
-                                Ver video ↗
-                            </a>
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Editado</span>
+                            <h3>Video editado 03</h3>
+                            <a href="https://drive.google.com/" target="_blank">Ver video ↗</a>
                         </div>
                     </article>
-
                 </div>
-            </div>
+            </section>
 
-            <!-- 03 PORTADAS -->
-            <div class="grupo" id="portadas">
-
-                <div class="grupo-titulo">
-                    <span>03 / DISEÑO VISUAL</span>
-                    <h2>Portadas</h2>
-                    <p>Diseños correspondientes a cada producción audiovisual.</p>
-                </div>
-
-                <div class="galeria">
-
+            <section class="grupo" id="portadas">
+                <h2>Portadas</h2>
+                <div class="rejilla">
                     <article class="tarjeta" data-category="portadas">
-                        <div class="miniatura galletas">
-                            <span>01</span>
-                            <i>PORTADA</i>
+                        <div class="portada-imagen">
+                            <img src="https://github.com/user-attachments/assets/38a94d90-3b3c-4c89-8e84-c27cfb8e9484" alt="Portada de galletas">
                         </div>
-
-                        <div class="card-body">
-                            <span class="categoria">PORTADA 01</span>
-                            <h3>Creación de galletas</h3>
-                            <p>Portada del proyecto audiovisual de galletas.</p>
+                        <div class="tarjeta-contenido">
+                            <h3>Galletas</h3>
                         </div>
                     </article>
-
                     <article class="tarjeta" data-category="portadas">
-                        <div class="miniatura rap">
-                            <span>02</span>
-                            <i>PORTADA</i>
+                        <div class="portada-imagen">
+                            <img src="https://github.com/user-attachments/assets/5de1bc4a-714f-47b7-b4a5-2283a745cf46" alt="Portada de rap">
                         </div>
-
-                        <div class="card-body">
-                            <span class="categoria">PORTADA 02</span>
-                            <h3>Elaboración de un rap</h3>
-                            <p>Portada correspondiente a la producción musical.</p>
+                        <div class="tarjeta-contenido">
+                            <h3>Rap</h3>
                         </div>
                     </article>
-
                     <article class="tarjeta" data-category="portadas">
-                        <div class="miniatura salida">
-                            <span>03</span>
-                            <i>PORTADA</i>
+                        <div class="portada-imagen">
+                            <img src="https://github.com/user-attachments/assets/39be4e01-9cd9-4f44-a501-c7bcc30be00f" alt="Portada de salida">
                         </div>
-
-                        <div class="card-body">
-                            <span class="categoria">PORTADA 03</span>
-                            <h3>Registro de una salida</h3>
-                            <p>Portada de la experiencia grupal.</p>
+                        <div class="tarjeta-contenido">
+                            <h3>Salida</h3>
                         </div>
                     </article>
-
                 </div>
-            </div>
+            </section>
 
-            <!-- 04 DESCRIPCIONES -->
-            <div class="grupo" id="descripciones">
-
-                <div class="grupo-titulo">
-                    <span>04 / DOCUMENTACIÓN</span>
-                    <h2>Descripciones en palabras</h2>
-                    <p>Información escrita sobre cada producción audiovisual.</p>
+            <section class="grupo" id="descripciones">
+                <h2>Descripciones</h2>
+                <div class="rejilla">
+                    <article class="tarjeta" data-category="descripciones">
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Descripción</span>
+                            <h3>Descripción 01</h3>
+                            <button class="detalle" data-title="Descripción 01" data-description="Aquí se encuentra la descripción del primer video.">Leer descripción</button>
+                        </div>
+                    </article>
+                    <article class="tarjeta" data-category="descripciones">
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Descripción</span>
+                            <h3>Descripción 02</h3>
+                            <button class="detalle" data-title="Descripción 02" data-description="Aquí se encuentra la descripción del segundo video.">Leer descripción</button>
+                        </div>
+                    </article>
+                    <article class="tarjeta" data-category="descripciones">
+                        <div class="tarjeta-contenido">
+                            <span class="etiqueta">Descripción</span>
+                            <h3>Descripción 03</h3>
+                            <button class="detalle" data-title="Descripción 03" data-description="Aquí se encuentra la descripción del tercer video.">Leer descripción</button>
+                        </div>
+                    </article>
                 </div>
+            </section>
 
-                <div class="galeria">
-
-                    <article class="tarjeta" data-category="descripciones">
-                        <div class="icono-texto">01</div>
-
-                        <div class="card-body">
-                            <span class="categoria">DESCRIPCIÓN 01</span>
-                            <h3>Creación de galletas</h3>
-                            <p>Descripción escrita del contenido y desarrollo del video.</p>
-
-                            <button class="detalle"
-                                data-title="Creación de galletas"
-                                data-description="Este video muestra el proceso de elaboración de galletas, incluyendo las actividades realizadas detrás de cámaras y los diferentes momentos que formaron parte de la experiencia.">
-                                Leer descripción ↗
-                            </button>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="descripciones">
-                        <div class="icono-texto">02</div>
-
-                        <div class="card-body">
-                            <span class="categoria">DESCRIPCIÓN 02</span>
-                            <h3>Elaboración de un rap</h3>
-                            <p>Descripción escrita del proceso creativo y las grabaciones.</p>
-
-                            <button class="detalle"
-                                data-title="Elaboración de un rap"
-                                data-description="Este video recopila el proceso de creación y grabación de un rap. Incluye los intentos realizados, las equivocaciones y los momentos espontáneos que surgieron durante la actividad.">
-                                Leer descripción ↗
-                            </button>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="descripciones">
-                        <div class="icono-texto">03</div>
-
-                        <div class="card-body">
-                            <span class="categoria">DESCRIPCIÓN 03</span>
-                            <h3>Registro de una salida</h3>
-                            <p>Descripción escrita de la experiencia y sus momentos.</p>
-
-                            <button class="detalle"
-                                data-title="Registro de una salida"
-                                data-description="Este video reúne diferentes momentos de una salida grupal, mostrando las actividades realizadas y las experiencias compartidas durante el encuentro.">
-                                Leer descripción ↗
-                            </button>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-
+            <p id="resultado">No se encontraron resultados.</p>
         </section>
-
     </main>
 
     <footer>
-        <h3>CHERRY ARCHIVE ♡</h3>
-        <p>Repositorio Digital de Videos</p>
-        <span>Proyecto académico · Archivo audiovisual</span>
+        <p>CHERRY ARCHIVE</p>
+        <span>Un archivo de momentos y creatividad.</span>
     </footer>
 
     <dialog id="modal">
-
         <div class="modal-contenido">
-
-            <button id="cerrar" class="cerrar"
-                aria-label="Cerrar ventana">×</button>
-
-            <span class="categoria">DESCRIPCIÓN DEL CONTENIDO</span>
-
+            <button id="cerrar" aria-label="Cerrar">×</button>
             <h2 id="modal-titulo"></h2>
-
             <p id="modal-texto"></p>
-
         </div>
-
     </dialog>
-    
-    <script src="script.js"></script>
 
+    <script src="script.js"></script>
 </body>
 </html>
