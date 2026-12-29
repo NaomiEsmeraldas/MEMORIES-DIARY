@@ -1,19 +1,23 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Archivo digital de videos, recuerdos y actividades.">
     <title>MEMORIES DIARY</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header>
-        <nav class="navegacion">
+
+    <header class="header">
+        <nav class="navbar">
             <a href="#inicio" class="logo">Memories Diary</a>
-            <div class="menu">
+
+            <div class="nav-links">
                 <a href="#inicio">Inicio</a>
-                <a href="#originales">Originales</a>
-                <a href="#editados">Editados</a>
+                <a href="#catalogo">Repositorio</a>
                 <a href="#portadas">Portadas</a>
                 <a href="#descripciones">Descripciones</a>
             </div>
@@ -21,27 +25,57 @@
     </header>
 
     <main>
+
         <section class="hero" id="inicio">
-            <p class="subtitulo">UN ESPACIO PARA GUARDAR RECUERDOS</p>
-            <h1>REPOSITORIO</h1>
-            <p class="hero-texto">Un pequeño archivo digital donde cada video, portada y descripción tiene su propio lugar.</p>
-            <a href="#contenido" class="boton">Explorar archivo</a>
+            <div class="hero-contenido">
+                <p class="subtitulo">UN ESPACIO PARA RECORDAR</p>
+                <h1>REPOSITORIO DIGITAL DE VIDEOS</h1>
+                <p>
+                    Una colección de trabajos, experiencias y momentos
+                    que forman parte de nuestros recuerdos.
+                </p>
+                <a href="#catalogo" class="boton">EXPLORAR REPOSITORIO</a>
+            </div>
         </section>
 
         <section class="estadisticas">
-            <div><strong>03</strong><span>Originales</span></div>
-            <div><strong>03</strong><span>Editados</span></div>
-            <div><strong>03</strong><span>Portadas</span></div>
-            <div><strong>03</strong><span>Descripciones</span></div>
-        </section>
-
-        <section class="contenido" id="contenido">
-            <div class="encabezado-seccion">
-                <p class="subtitulo">DESCUBRE LA COLECCIÓN</p>
-                <h2>Nuestro archivo</h2>
+            <div class="estadistica">
+                <h2>03</h2>
+                <p>Videos originales</p>
             </div>
 
-            <input type="text" id="buscador" placeholder="Buscar en el archivo...">
+            <div class="estadistica">
+                <h2>03</h2>
+                <p>Videos editados</p>
+            </div>
+
+            <div class="estadistica">
+                <h2>03</h2>
+                <p>Portadas</p>
+            </div>
+
+            <div class="estadistica">
+                <h2>03</h2>
+                <p>Descripciones</p>
+            </div>
+        </section>
+
+        <section class="seccion" id="catalogo">
+
+            <div class="encabezado-seccion">
+                <p class="subtitulo">NUESTRA COLECCIÓN</p>
+                <h2>Repositorio de videos</h2>
+                <p>Explora cada uno de los trabajos que forman parte de este archivo.</p>
+            </div>
+
+            <div class="busqueda">
+                <input
+                    type="text"
+                    id="buscador"
+                    placeholder="Buscar videos..."
+                    autocomplete="off"
+                >
+            </div>
 
             <div class="filtros">
                 <button class="filtro activo" data-filter="todos">Todos</button>
@@ -51,142 +85,245 @@
                 <button class="filtro" data-filter="descripciones">Descripciones</button>
             </div>
 
-            <section class="grupo" id="originales">
-                <h2>Videos originales</h2>
-                <div class="rejilla">
-                    <article class="tarjeta" data-category="originales">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Original</span>
-                            <h3>Rap</h3>
-                            <a href="https://drive.google.com/file/d/1OBAkKyd3BhPxKVJR6AfYVFEDgTAwK7Hi/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Ver video ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="originales">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Original</span>
-                            <h3>Galletas</h3>
-                            <a href="https://drive.google.com/file/d/16DohsRKqhcGboZUGp8R-ZHN9dZaF-z4n/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Ver video ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="originales">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Original</span>
-                            <h3>Salida</h3>
-                            <a href="https://drive.google.com/file/d/1x2z2ONSXfkcLDBQDTt14Q_dZjOwfvQGh/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Ver video ↗</a>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="grupo" id="editados">
-                <h2>Videos editados</h2>
-                <div class="rejilla">
-                    <article class="tarjeta" data-category="editados">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Editado</span>
-                            <h3>Rap</h3>
-                            <a href="https://drive.google.com/file/d/1SETzk_xRsuZjo0QbZ5Mq_xJiHD75F9b5/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Ver video ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="editados">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Editado</span>
-                            <h3>Galletas</h3>
-                            <a href="https://drive.google.com/file/d/1QQ6VLZDazB5Z-kexG35T5mhFD5v4FFZJ/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Ver video ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="editados">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Editado</span>
-                            <h3>Salida</h3>
-                            <a href="https://drive.google.com/file/d/1NzQ1o0z7V6nHlGtj9Cd6eDua0wrLn_Gd/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Ver video ↗</a>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="grupo" id="portadas">
-                <h2>Portadas</h2>
-                <div class="rejilla">
-                    <article class="tarjeta" data-category="portadas">
-                        <div class="portada-imagen">
-                            <img src="https://github.com/user-attachments/assets/38a94d90-3b3c-4c89-8e84-c27cfb8e9484" alt="Portada de galletas">
-                        </div>
-                        <div class="tarjeta-contenido">
-                            <h3>Galletas</h3>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="portadas">
-                        <div class="portada-imagen">
-                            <img src="https://github.com/user-attachments/assets/5de1bc4a-714f-47b7-b4a5-2283a745cf46" alt="Portada de rap">
-                        </div>
-                        <div class="tarjeta-contenido">
-                            <h3>Rap</h3>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="portadas">
-                        <div class="portada-imagen">
-                            <img src="https://github.com/user-attachments/assets/39be4e01-9cd9-4f44-a501-c7bcc30be00f" alt="Portada de salida">
-                        </div>
-                        <div class="tarjeta-contenido">
-                            <h3>Salida</h3>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="grupo" id="descripciones">
-                <h2>Descripciones</h2>
-                <div class="rejilla">
-                    <article class="tarjeta" data-category="descripciones">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Descripción</span>
-                            <h3>Descripción 01</h3>
-                            <button class="detalle" data-title="RAP SOBRE LA RED WAN" data-description="Un trabajo grupal bastante diferente a lo habitual. En este video presentamos un rap sobre la red WAN, en el que convertimos las respuestas del tema en versos siguiendo el ritmo de la canción. Fue una forma creativa de aprender y, sobre todo, de salir un poquito de nuestra zona de confort.">Leer descripción</button>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="descripciones">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Descripción</span>
-                            <h3>Descripción 02</h3>
-                            <button class="detalle" data-title="ELABORACIÓN DE GALLETAS CON CHISPAS DE CHOCOLATE" data-description="Durante esta actividad realizamos la preparación de galletas con chispas de chocolate, utilizando ingredientes como mantequilla, azúcar, harina, huevos y chocolate. Primero mezclamos los ingredientes hasta obtener una masa uniforme, luego la dejamos refrigerar y finalmente formamos las galletas para llevarlas al horno. Además, compartimos un momento creativo pintando un lienzo con temática navideña, lo que hizo que la jornada fuera más divertida y especial. Fue una experiencia agradable en la que aprendimos, trabajamos en equipo y disfrutamos de ambas actividades.">Leer descripción</button>
-                        </div>
-                    </article>
-
-                    <article class="tarjeta" data-category="descripciones">
-                        <div class="tarjeta-contenido">
-                            <span class="etiqueta">Descripción</span>
-                            <h3>Descripción 03</h3>
-                            <button class="detalle" data-title="SALIDA NAVIDEÑA" data-description="Aunque este año no tuvimos nuestra tradicional fiestita de Navidad, decidimos reunirnos para compartir un momento juntas. Acompañadas de adultos, salimos a comer pizza y terminamos dando más vueltas de las esperadas buscando Domino's, pues pensábamos que estaba en el Mall de Los Ceibos. Al llegar, encontramos el local lleno, así que aprovechamos para dar una vuelta y esperar hasta conseguir una mesa. Finalmente, disfrutamos de nuestra pizza y compramos torta y bebidas para terminar la salida mientras esperábamos el carro. Una reunión que, entre caminatas y esperas, terminó convirtiéndose en un lindo recuerdo.">Leer descripción</button>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
             <p id="resultado">No se encontraron resultados.</p>
-        </section>
-    </main>
 
-    <footer>
-        <p>Memories Diary</p>
-        <span>Un archivo de momentos y creatividad.</span>
-    </footer>
+            <div class="grupo" id="originales">
+                <div class="encabezado-grupo">
+                    <p class="subtitulo">01 / ARCHIVO</p>
+                    <h3>Videos originales</h3>
+                </div>
+
+                <div class="contenedor-tarjetas">
+
+                    <article class="tarjeta" data-category="originales">
+                        <div class="miniatura rap">
+                            <span>01</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">VIDEO ORIGINAL</p>
+                            <h4>Elaboración de un rap</h4>
+                            <a
+                                href="https://drive.google.com/file/d/1OBAkKyd3BhPxKVJR6AfYVFEDgTAwK7Hi/view?usp=drive_link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="boton-tarjeta"
+                            >Ver video ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-category="originales">
+                        <div class="miniatura galletas">
+                            <span>02</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">VIDEO ORIGINAL</p>
+                            <h4>Creación de galletas</h4>
+                            <a
+                                href="https://drive.google.com/file/d/16DohsRKqhcGboZUGp8R-ZHN9dZaF-z4n/view?usp=drive_link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="boton-tarjeta"
+                            >Ver video ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-category="originales">
+                        <div class="miniatura salida">
+                            <span>03</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">VIDEO ORIGINAL</p>
+                            <h4>Registro de una salida</h4>
+                            <a
+                                href="https://drive.google.com/file/d/1x2z2ONSXfkcLDBQDTt14Q_dZjOwfvQGh/view?usp=drive_link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="boton-tarjeta"
+                            >Ver video ↗</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <div class="grupo" id="editados">
+                <div class="encabezado-grupo">
+                    <p class="subtitulo">02 / EDICIÓN</p>
+                    <h3>Videos editados</h3>
+                </div>
+
+                <div class="contenedor-tarjetas">
+
+                    <article class="tarjeta" data-category="editados">
+                        <div class="miniatura rap">
+                            <span>01</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">VIDEO EDITADO</p>
+                            <h4>Elaboración de un rap</h4>
+                            <a
+                                href="https://drive.google.com/file/d/1SETzk_xRsuZjo0QbZ5Mq_xJiHD75F9b5/view?usp=drive_link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="boton-tarjeta"
+                            >Ver video ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-category="editados">
+                        <div class="miniatura galletas">
+                            <span>02</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">VIDEO EDITADO</p>
+                            <h4>Creación de galletas</h4>
+                            <a
+                                href="https://drive.google.com/file/d/1QQ6VLZDazB5Z-kexG35T5mhFD5v4FFZJ/view?usp=drive_link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="boton-tarjeta"
+                            >Ver video ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-category="editados">
+                        <div class="miniatura salida">
+                            <span>03</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">VIDEO EDITADO</p>
+                            <h4>Registro de una salida</h4>
+                            <a
+                                href="https://drive.google.com/file/d/1NzQ1o0z7V6nHlGtj9Cd6eDua0wrLn_Gd/view?usp=drive_link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="boton-tarjeta"
+                            >Ver video ↗</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <div class="grupo" id="portadas">
+                <div class="encabezado-grupo">
+                    <p class="subtitulo">03 / DISEÑO</p>
+                    <h3>Portadas</h3>
+                </div>
+
+                <div class="contenedor-tarjetas">
+
+                    <article class="tarjeta" data-category="portadas">
+                        <img
+                            src="https://github.com/user-attachments/assets/5de1bc4a-714f-47b7-b4a5-2283a745cf46"
+                            alt="Portada del rap sobre la red WAN"
+                        >
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">PORTADA 01</p>
+                            <h4>Rap sobre la red WAN</h4>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-category="portadas">
+                        <img
+                            src="https://github.com/user-attachments/assets/38a94d90-3b3c-4c89-8e84-c27cfb8e9484"
+                            alt="Portada de elaboración de galletas"
+                        >
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">PORTADA 02</p>
+                            <h4>Elaboración de galletas</h4>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-category="portadas">
+                        <img
+                            src="https://github.com/user-attachments/assets/39be4e01-9cd9-4f44-a501-c7bcc30be00f"
+                            alt="Portada de la salida navideña"
+                        >
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">PORTADA 03</p>
+                            <h4>Salida navideña</h4>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <div class="grupo" id="descripciones">
+                <div class="encabezado-grupo">
+                    <p class="subtitulo">04 / DETALLES</p>
+                    <h3>Descripciones</h3>
+                </div>
+
+                <div class="contenedor-tarjetas">
+
+                    <article class="tarjeta" data-category="descripciones">
+                        <div class="miniatura rap">
+                            <span>01</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">DESCRIPCIÓN 01</p>
+                            <h4>Rap sobre la red WAN</h4>
+                            <button
+                                class="detalle boton-tarjeta"
+                                data-title="Rap sobre la red WAN"
+                                data-description="Un trabajo grupal bastante diferente a lo habitual. En este video presentamos un rap sobre la red WAN, en el que convertimos las respuestas del tema en versos siguiendo el ritmo de la canción. Fue una forma creativa de aprender y, sobre todo, de salir un poquito de nuestra zona de confort."
+                            >Leer descripción</button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-category="descripciones">
+                        <div class="miniatura galletas">
+                            <span>02</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">DESCRIPCIÓN 02</p>
+                            <h4>Elaboración de galletas con chispas de chocolate</h4>
+                            <button
+                                class="detalle boton-tarjeta"
+                                data-title="Elaboración de galletas con chispas de chocolate"
+                                data-description="Durante esta actividad realizamos la preparación de galletas con chispas de chocolate, utilizando ingredientes como mantequilla, azúcar, harina, huevos y chocolate. Primero mezclamos los ingredientes hasta obtener una masa uniforme, luego la dejamos refrigerar y finalmente formamos las galletas para llevarlas al horno. Además, compartimos un momento creativo pintando un lienzo con temática navideña, lo que hizo que la jornada fuera más divertida y especial. Fue una experiencia agradable en la que aprendimos, trabajamos en equipo y disfrutamos de ambas actividades."
+                            >Leer descripción</button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-category="descripciones">
+                        <div class="miniatura salida">
+                            <span>03</span>
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <p class="categoria">DESCRIPCIÓN 03</p>
+                            <h4>Salida navideña</h4>
+                            <button
+                                class="detalle boton-tarjeta"
+                                data-title="Salida navideña"
+                                data-description="Aunque este año no tuvimos nuestra tradicional fiestita de Navidad, decidimos reunirnos para compartir un momento juntas. Acompañadas de adultos, salimos a comer pizza y terminamos dando más vueltas de las esperadas buscando Domino's, pues pensábamos que estaba en el Mall de Los Ceibos. Al llegar, encontramos el local lleno, así que aprovechamos para dar una vuelta y esperar hasta conseguir una mesa. Finalmente, disfrutamos de nuestra pizza y compramos torta y bebidas para terminar la salida mientras esperábamos el carro. Una reunión que, entre caminatas y esperas, terminó convirtiéndose en un lindo recuerdo."
+                            >Leer descripción</button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
 
     <dialog id="modal">
         <div class="modal-contenido">
             <button id="cerrar" aria-label="Cerrar">×</button>
+            <p class="subtitulo">MEMORIES DIARY</p>
             <h2 id="modal-titulo"></h2>
             <p id="modal-texto"></p>
         </div>
     </dialog>
 
+    <footer class="footer">
+        <p>Memories Diary</p>
+        <span>Un archivo de momentos para recordar.</span>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
